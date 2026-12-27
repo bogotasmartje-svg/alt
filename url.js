@@ -1,4 +1,4 @@
-const url = new URL("ssh ja@ja-To-Be-Filled-By-O-E-M cd /opt/lampp/htdocs/dashboard/nochedeluna/index.html");
+const url = new URL("http://localhost/dashboard/nochedeluna/index.html");
 url.pathname = "/nuevo-nombre";
 url.searchParams.set("vista", "resumen"); // agrega o sobrescribe
 
