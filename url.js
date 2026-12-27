@@ -7,6 +7,6 @@ const url = new URL(`http://${ip}:${puerto}${ruta}`);
 console.log(url.href); // http://140.82.114.3
 
 // Reemplazar el host de una URL existente por una IP
-const actual = new URL("http://mi-servidor.local");
+const actual = new URL("http://sdfe.ddns.net");
 actual.hostname = ip; // conserva puerto, ruta y parámetros
 console.log(actual.href); // http://140.82.114.3
